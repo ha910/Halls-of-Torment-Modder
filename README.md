@@ -13,6 +13,4 @@ python3 .\HoT-mod.py HoT_profile.dat
 
 //Program will save a new file as HoT_profile_modded.dat, you have to remove the _modded and put that HoT_profile.dat back in the steam folder
 
-<img width="1140" height="640" alt="image" src="https://github.com/user-attachments/assets/c3f93370-760f-4bf4-bab9-e898976b4918" />
-
 
